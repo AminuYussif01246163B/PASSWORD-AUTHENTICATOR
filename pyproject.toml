@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "password-authenticator"
+version = "1.0.0"
+description = "A secure password authentication system"
+requires-python = ">=3.13"
+dependencies = [
+    "Flask==3.0.0",
+    "bcrypt==4.1.2",
+    "PyJWT==2.8.0",
+    "python-dotenv==1.0.0",
+    "Werkzeug==3.0.1",
+    "Flask-CORS==4.0.0",
+    "SQLAlchemy==2.0.23",
+    "Flask-SQLAlchemy==3.1.1",
+    "email-validator==2.1.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["*"]
